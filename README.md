@@ -1,16 +1,22 @@
-# 👋 Hola, soy Cristian Bru
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,100:000000&height=180&section=header&text=Cristian%20Bru&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20de%20Software%20en%20formaci%C3%B3n&descAlignY=58&descSize=18"/>
 
-📧 Escríbeme a **cristianbruc11@gmail.com** para prácticas, proyectos o colaboraciones
+<div align="center">
 
-- 🎓 Estudiante de **Ingeniería de Sistemas** (4.º semestre) en la Universidad de Cartagena
-- 💻 Construyo aplicaciones web, de escritorio e IoT desde Cartagena de Indias, Colombia
-- 🌱 Actualmente fortaleciendo **React, Node.js y PostgreSQL** con proyectos full-stack
-- 🔭 Proyecto principal: [GymSaaS](https://github.com/brucristian/GymSaas), sistema SaaS para gimnasios desplegado en Vercel y Render
-- 🌐 Portafolio: https://brucristian.github.io/Portafolio_Bru/
-- 💼 LinkedIn: https://www.linkedin.com/in/cristian-bru-cano/
-- ⚡ Dato curioso: Java es mi lenguaje más usado, con más de 22.000 líneas en mis repos
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2600&pause=900&color=E10600&center=true&vCenter=true&width=620&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Java+%7C+React+%7C+Node.js+%7C+Python;Construyo+apps+web%2C+escritorio+e+IoT;Desde+Cartagena+de+Indias%2C+Colombia)](https://github.com/brucristian)
 
-## 🛠️ Tech Stack
+</div>
+
+Estudiante de Ingeniería de Sistemas (4.º semestre) en la Universidad de Cartagena. Construyo aplicaciones web, de escritorio e IoT. Java es mi base; React, Node.js y PostgreSQL, mi salto full-stack.
+
+- Proyecto principal: [GymSaaS](https://github.com/brucristian/GymSaas), sistema SaaS para gimnasios desplegado en Vercel y Render
+- Portafolio: https://brucristian.github.io/Portafolio_Bru/
+- LinkedIn: https://www.linkedin.com/in/cristian-bru-cano/
+- Contacto: cristianbruc11@gmail.com
+- Dato: Java es mi lenguaje más usado, con más de 22.000 líneas en mis repos
+
+## Tech Stack
+
+<div align="center">
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -28,10 +34,11 @@
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 
-## 🚀 Proyectos destacados
+</div>
+
+## Proyectos destacados
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
@@ -40,7 +47,25 @@
 | [Monitor IoT](https://github.com/brucristian/Proyecto_IOT_Consumo_De_Energia) | Consumo eléctrico en tiempo real con ESP32 y alertas Wi-Fi | ESP32 · Kotlin |
 | [Portafolio](https://github.com/brucristian/Portafolio_Bru) | Mi portafolio personal desplegado en GitHub Pages | React · Vite |
 
-## 📊 GitHub Stats
+## GitHub Trophies
+
+<div align="center">
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=brucristian&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/brucristian)
+
+</div>
+
+## GitHub Stats
+
+<div align="center">
 
 ![Stats de Cristian](https://github-readme-stats.vercel.app/api?username=brucristian&show_icons=true&theme=dark&hide_border=true)
 ![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=brucristian&layout=compact&theme=dark&hide_border=true)
+
+![Racha de contribuciones](https://streak-stats.demolab.com?user=brucristian&theme=dark&hide_border=true)
+
+![Gráfico de actividad](https://github-readme-activity-graph.vercel.app/graph?username=brucristian&theme=react-dark&hide_border=true&area=true)
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:8B0000&height=110&section=footer"/>
