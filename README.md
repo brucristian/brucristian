@@ -59,9 +59,6 @@ Estudiante de Ingeniería de Sistemas (4.º semestre) en la Universidad de Carta
 
 <div align="center">
 
-![Stats de Cristian](https://github-readme-stats-sigma-five.vercel.app/api?username=brucristian&show_icons=true&theme=dark&hide_border=true)
-![Lenguajes más usados](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=brucristian&layout=compact&theme=dark&hide_border=true)
-
 ![Racha de contribuciones](https://streak-stats.demolab.com?user=brucristian&theme=dark&hide_border=true)
 
 ![Gráfico de actividad](https://github-readme-activity-graph.vercel.app/graph?username=brucristian&theme=react-dark&hide_border=true&area=true)
