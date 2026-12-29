@@ -47,11 +47,11 @@ Estudiante de Ingeniería de Sistemas (4.º semestre) en la Universidad de Carta
 | [Monitor IoT](https://github.com/brucristian/Proyecto_IOT_Consumo_De_Energia) | Consumo eléctrico en tiempo real con ESP32 y alertas Wi-Fi | ESP32 · Kotlin |
 | [Portafolio](https://github.com/brucristian/Portafolio_Bru) | Mi portafolio personal desplegado en GitHub Pages | React · Vite |
 
-## GitHub Trophies
+## Resumen de perfil
 
 <div align="center">
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=brucristian&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/brucristian)
+![Resumen](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=brucristian&theme=github_dark)
 
 </div>
 
@@ -59,8 +59,8 @@ Estudiante de Ingeniería de Sistemas (4.º semestre) en la Universidad de Carta
 
 <div align="center">
 
-![Stats de Cristian](https://github-readme-stats.vercel.app/api?username=brucristian&show_icons=true&theme=dark&hide_border=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=brucristian&layout=compact&theme=dark&hide_border=true)
+![Stats de Cristian](https://github-readme-stats-sigma-five.vercel.app/api?username=brucristian&show_icons=true&theme=dark&hide_border=true)
+![Lenguajes más usados](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=brucristian&layout=compact&theme=dark&hide_border=true)
 
 ![Racha de contribuciones](https://streak-stats.demolab.com?user=brucristian&theme=dark&hide_border=true)
 
